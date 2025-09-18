@@ -1,8 +1,8 @@
 def even_odd_generator():
-    is_even = False
+    is_even = True
     while True:
-        is_even = not is_even
         if is_even:
             yield "Парне"
         else:
             yield "Непарне"
+        is_even = not is_even
