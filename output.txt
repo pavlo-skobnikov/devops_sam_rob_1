@@ -1,0 +1,31 @@
+
+=== `print_string` section start ===
+
+Hello, World!
+Аргумент має бути рядком, проте був наданий аргумент типу: int
+
+=== `print_string` section end ===
+
+=== `analyze_string_case` section start ===
+
+Всі літери великі
+Всі літери малі
+Змішаний регістр
+
+=== `analyze_string_case` section end ===
+
+=== `get_upper_smogtether` section start ===
+
+['S', 'M', 'O', 'G', 'T', 'E', 'T', 'H', 'E', 'R']
+
+=== `get_upper_smogtether` section end ===
+
+=== `even_odd_generator` section start ===
+
+Парне
+Непарне
+Парне
+Непарне
+Парне
+
+=== `even_odd_generator` section end ===
