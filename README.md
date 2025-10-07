@@ -1,4 +1,4 @@
-# DevOps - Самостійна робота 1
+# DevOps - Assignment 1
 
 The contents of the [output.txt](./output.txt) are the results of the following command:
 
